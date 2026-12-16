@@ -73,7 +73,6 @@ export default function Footer() {
 
       <div className="container footer-bottom">
         <p>© {new Date().getFullYear()} دِيار للعقارات. كل الحقوق محفوظة.</p>
-        <p className="footer-note">موقع تجريبي (بورتفوليو) — العقارات والأسعار والأرقام للعرض فقط.</p>
         <p className="footer-credit">
           تصميم وتطوير:{' '}
           <a href="https://github.com/amiraabdelatty46-ops" target="_blank" rel="noreferrer">
